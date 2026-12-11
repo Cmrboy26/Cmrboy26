@@ -1,6 +1,6 @@
 # Hi, I'm Colten!
 
-I'm a first-year Software Engineering student at MSOE who strives to live a life of learning. In my time outside of studying and school work, I design and develop various types of projects. In the past, I've programmed a full-stack web application with a relational database, a completed game networked using a server-client model, and a state-qualifying robot for FIRST Tech Challenge with autonomous capabilities. (You can view all these projects and more in my pinned repositories below).
+I'm a Software Engineering student at MSOE who strives to live a life of learning. In my time outside of studying and school work, I design and develop various types of projects. In the past, I've programmed a full-stack web application with a relational database, a completed game networked using a server-client model, and a state-qualifying robot for FIRST Tech Challenge with autonomous capabilities. (You can view all these projects and more in my pinned repositories below).
   
 ## What am I up to?
 
